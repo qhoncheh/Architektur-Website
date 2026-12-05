@@ -24,7 +24,7 @@ const Header = () => {
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
     return () => {
-      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("scroll", onScroll);   
       window.removeEventListener("resize", onScroll);
     };
   }, []);
