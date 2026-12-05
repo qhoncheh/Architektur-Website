@@ -17,8 +17,8 @@ const Header = () => {
         const headerBottom = header?.getBoundingClientRect().bottom ?? 106;
         setScrolled(hero.getBoundingClientRect().bottom <= headerBottom);
       } else {
-        setScrolled(window.scrollY > 0);
-      }
+        setScrolled(window.scrollY > 0); 
+      }    
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
