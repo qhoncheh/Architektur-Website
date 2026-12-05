@@ -47,6 +47,11 @@
   background: #77866a;
 }
 
+.assistant-launcher:not(.is-open) > svg {
+  animation: assistant-icon-pulse 1.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
 .assistant-panel {
   display: flex;
   width: min(370px, calc(100vw - 32px));
@@ -257,6 +262,11 @@ html[dir="rtl"] .assistant-form {
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
+@keyframes assistant-icon-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
 @media (max-width: 480px) {
   .home-assistant {
     right: max(16px, env(safe-area-inset-right));
@@ -283,5 +293,9 @@ html[dir="rtl"] .assistant-form {
 
   .assistant-launcher {
     transition: none;
+  }
+
+  .assistant-launcher > svg {
+    animation: none;
   }
 }
