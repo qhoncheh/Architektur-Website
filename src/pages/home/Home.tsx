@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { slides } from "../../components/projects/projectsData";
+import HomeAssistant from "../../components/layout/HomeAssistant";
 import "./Home.css";
 
 const heroVideos = ["/video/villa-hero.mp4", "/video/22.mp4"];
@@ -87,6 +88,7 @@ const Home = () => {
       </section>
 
       {/* <section className="contact-cta section-shell reveal-up"><span className="section-label">04 / HAVE A PROJECT IN MIND?</span><h2>Let’s make<br /><em>space for it.</em></h2><Link to="/contact" className="cta-link">TELL US ABOUT IT <Arrow /></Link><div className="cta-orbit" aria-hidden="true">GA</div></section> */}
+      <HomeAssistant />
     </div>
   );
 };

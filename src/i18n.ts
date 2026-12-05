@@ -8,6 +8,20 @@ const resources = {
       siteTitle: "Ghazaleh Ataei | Architecture & Interiors",
       menu: { projects: "Projects", about: "About", contact: "Contact", downloadCV: "Download CV", toggle: "Toggle navigation" },
       brand: { home: "Ghazaleh Ataei home", tagline: "Architecture & Interiors", footerTagline: "Architecture · Interiors · Objects" },
+      assistant: {
+        title: "Studio assistant", status: "Here to help", open: "Open studio assistant", close: "Close studio assistant",
+        send: "Send message", placeholder: "Ask me a question...", contactLink: "Go to contact page",
+        greeting: "Hello! I'm the studio assistant. Ask me about projects, services, or getting in touch.",
+        suggestions: { projects: "Selected projects", services: "Services", contact: "Get in touch" },
+        answers: {
+          projects: "The portfolio features residential architecture and interior projects, including villas and thoughtfully designed living spaces. Browse the selected work on the homepage for details.",
+          services: "The studio offers architecture, interior design, and spatial direction, from the first sketch through the finishing details.",
+          contact: "For project inquiries and collaborations, visit the contact page to find the studio's contact details.",
+          location: "The independent architecture studio is based in Mazandaran, Iran.",
+          about: "Ghazaleh Ataei is an independent architecture and interior design studio. Its approach considers the site, natural light, materials, and the people who use each space.",
+          fallback: "I can help with the studio's projects, services, location, and contact details. Try asking about one of these topics.",
+        },
+      },
       Design: "Designed & developed by", footer: "© 2026 All rights reserved", footerContact: "Start a conversation",
       ContactMe: "Contact me", AboutMe: "About me", Previous: "Previous", Next: "Next",
       about: {
@@ -49,6 +63,20 @@ const resources = {
       siteTitle: "Ghazaleh Ataei | Architektur & Innenräume",
       menu: { projects: "Projekte", about: "Über uns", contact: "Kontakt", downloadCV: "Lebenslauf herunterladen", toggle: "Navigation umschalten" },
       brand: { home: "Ghazaleh Ataei – Startseite", tagline: "Architektur & Innenräume", footerTagline: "Architektur · Innenräume · Objekte" },
+      assistant: {
+        title: "Studio-Assistentin", status: "Gerne für Sie da", open: "Studio-Assistentin öffnen", close: "Studio-Assistentin schließen",
+        send: "Nachricht senden", placeholder: "Stellen Sie eine Frage...", contactLink: "Zur Kontaktseite",
+        greeting: "Hallo! Ich bin die Studio-Assistentin. Fragen Sie mich zu Projekten, Leistungen oder Kontaktmöglichkeiten.",
+        suggestions: { projects: "Ausgewählte Projekte", services: "Leistungen", contact: "Kontakt aufnehmen" },
+        answers: {
+          projects: "Das Portfolio umfasst Wohnarchitektur und Innenraumgestaltung, darunter Villen und sorgfältig gestaltete Wohnbereiche. Entdecken Sie die ausgewählten Projekte auf der Startseite.",
+          services: "Das Studio bietet Architektur, Innenarchitektur und räumliche Gestaltung – von der ersten Skizze bis zu den letzten Details.",
+          contact: "Für Projektanfragen und Kooperationen finden Sie die Kontaktdaten auf der Kontaktseite.",
+          location: "Das unabhängige Architekturstudio befindet sich in Mazandaran, Iran.",
+          about: "Ghazaleh Ataei ist ein unabhängiges Architektur- und Innenarchitekturstudio. Der Entwurfsansatz berücksichtigt den Ort, das natürliche Licht, die Materialien und die Menschen, die den Raum nutzen.",
+          fallback: "Ich helfe Ihnen gerne mit Informationen zu Projekten, Leistungen, Standort und Kontakt. Fragen Sie einfach zu einem dieser Themen.",
+        },
+      },
       Design: "Gestaltet & entwickelt von", footer: "© 2026 Alle Rechte vorbehalten", footerContact: "Kontakt aufnehmen",
       ContactMe: "Kontakt", AboutMe: "Über mich", Previous: "Zurück", Next: "Weiter",
       about: {
@@ -89,6 +117,20 @@ const resources = {
       siteTitle: "غزاله عطایی | معماری و طراحی داخلی",
       menu: { projects: "پروژه‌ها", about: "درباره ما", contact: "تماس", downloadCV: "دانلود رزومه", toggle: "باز و بسته کردن منو" },
       brand: { home: "صفحه اصلی غزاله عطایی", tagline: "معماری و طراحی داخلی", footerTagline: "معماری · طراحی داخلی · اشیا" },
+      assistant: {
+        title: "دستیار استودیو", status: "همراه شما هستم", open: "باز کردن دستیار استودیو", close: "بستن دستیار استودیو",
+        send: "ارسال پیام", placeholder: "سؤالتان را بپرسید...", contactLink: "رفتن به صفحه تماس",
+        greeting: "سلام! من دستیار استودیو هستم. درباره پروژه‌ها، خدمات یا راه‌های ارتباطی از من بپرسید.",
+        suggestions: { projects: "پروژه‌های منتخب", services: "خدمات", contact: "ارتباط با ما" },
+        answers: {
+          projects: "نمونه‌کارهای استودیو شامل پروژه‌های معماری مسکونی و طراحی داخلی، از جمله ویلاها و فضاهای زندگی سنجیده است. برای دیدن جزئیات، پروژه‌های منتخب صفحه اصلی را ببینید.",
+          services: "خدمات استودیو شامل معماری، طراحی داخلی و طراحی فضایی است؛ از نخستین طرح تا آخرین جزئیات.",
+          contact: "برای پرسش درباره پروژه‌ها و همکاری، اطلاعات تماس را در صفحه تماس ببینید.",
+          location: "استودیوی مستقل معماری در مازندران، ایران فعالیت می‌کند.",
+          about: "غزاله عطایی استودیویی مستقل در زمینه معماری و طراحی داخلی است. در رویکرد طراحی، ویژگی‌های مکان، نور طبیعی، مصالح و افرادی که از فضا استفاده می‌کنند در نظر گرفته می‌شوند.",
+          fallback: "می‌توانم درباره پروژه‌ها، خدمات، موقعیت استودیو و راه‌های ارتباطی راهنمایی‌تان کنم. یکی از این موضوع‌ها را بپرسید.",
+        },
+      },
       Design: "طراحی و توسعه توسط", footer: "© ۲۰۲۶ تمامی حقوق محفوظ است", footerContact: "شروع گفتگو",
       ContactMe: "تماس با من", AboutMe: "درباره من", Previous: "قبلی", Next: "بعدی",
       about: {
