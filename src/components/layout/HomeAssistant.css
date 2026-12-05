@@ -31,11 +31,6 @@
   box-shadow: 0 12px 36px rgba(0, 0, 0, .34);
 }
 
-.assistant-launcher.is-open {
-  color: #f4f1e9;
-  background: #292923;
-}
-
 .assistant-launcher-pulse {
   position: absolute;
   top: 4px;

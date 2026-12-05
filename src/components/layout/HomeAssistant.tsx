@@ -134,16 +134,18 @@ const HomeAssistant = () => {
           </form>
         </section>
       )}
-      <button
-        className={`assistant-launcher${isOpen ? " is-open" : ""}`}
-        type="button"
-        onClick={() => setIsOpen((open) => !open)}
-        aria-label={isOpen ? t("assistant.close") : t("assistant.open")}
-        aria-expanded={isOpen}
-      >
-        {isOpen ? <FiX aria-hidden="true" /> : <FiMessageCircle aria-hidden="true" />}
-        {!isOpen && <span className="assistant-launcher-pulse" aria-hidden="true" />}
-      </button>
+      {!isOpen && (
+        <button
+          className="assistant-launcher"
+          type="button"
+          onClick={() => setIsOpen(true)}
+          aria-label={t("assistant.open")}
+          aria-expanded={false}
+        >
+          <FiMessageCircle aria-hidden="true" />
+          <span className="assistant-launcher-pulse" aria-hidden="true" />
+        </button>
+      )}
     </div>
   );
 };
