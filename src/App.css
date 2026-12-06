@@ -14,5 +14,7 @@
 @media(max-width:640px){.project-detail-page{padding:110px 7vw 60px}.project-detail-heading{align-items:flex-start;gap:20px}.project-detail-heading>span{text-align:right;max-width:130px;line-height:1.6}.project-detail-grid{grid-template-columns:1fr;gap:25px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-up{opacity:1;transform:none}}
 
+.home-page .intro-grid h2,.home-page .section-heading h2,.home-page .services-content h2{font-size:clamp(38px,5vw,72px)}
+@media(max-width:640px){.home-page .intro-grid h2,.home-page .section-heading h2,.home-page .services-content h2{font-size:clamp(40px,10vw,58px)}}
 
 
