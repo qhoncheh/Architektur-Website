@@ -46,7 +46,7 @@ const Home = () => {
           onError={playNextHeroVideo}
         />
         <div className="hero-shade" />
-        <div className="hero-topline"><span>{t("home.studio")}</span><span>{t("home.location")}</span></div>
+        <div className="hero-topline"><span>{t("home.studio")}</span></div>
         <div className="hero-copy">
           <p className="hero-description">{t("home.description")}</p>
           <a className="circle-link" href="#projects" aria-label={t("home.exploreLabel")}><span>{t("home.explore")}</span><Arrow /></a>

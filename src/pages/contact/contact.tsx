@@ -42,7 +42,7 @@ const Contact = () => {
           <Col xs={24} lg={12}>
             <figure className="contact-image" data-aos="fade-up" data-aos-delay="150">
               <img src={photoUrl} alt={t("contact.imageAlt")} />
-              <figcaption><span>{t("contact.location")}</span><span>{t("contact.availability")}</span></figcaption>
+              <figcaption><span>{t("contact.location")}</span></figcaption>
             </figure>
           </Col>
         </Row>
