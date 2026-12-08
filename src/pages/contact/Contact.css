@@ -49,6 +49,35 @@
   line-height: 1.9;
 }
 
+.contact-project-cta {
+  margin: 0 0 30px;
+  border: 1px solid #49443a;
+  padding: 18px;
+  background: rgba(198, 174, 140, .06);
+}
+
+.contact-project-cta p {
+  margin: 0 0 16px;
+  color: #d2cec4;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.contact-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #c6ae8c;
+  padding-bottom: 7px;
+  color: #f4f1e9;
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+.contact-project-link:hover {
+  color: #c6ae8c;
+}
+
 .contact-list {
   border-top: 1px solid #37362f;
 }

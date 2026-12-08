@@ -6,27 +6,11 @@ import {
   TeamOutlined,
 } from "@ant-design/icons";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router";
 import type { InfoItem } from "../../types/type";
+import type { Project } from "./projectsData";
 
 const { Title, Text, Paragraph } = Typography;
-
-type Project = {
-  id: string;
-  translationKey: string;
-  titleKey: string;
-  subtitleKey: string;
-  textKey: string;
-  landArea: string;
-  builtArea: string;
-  images: string[];
-  year: {
-    design: string;
-    completion: string;
-  };
-  designTeam: {
-    architect: string;
-  };
-};
 
 type Props = {
   project: Project;
@@ -87,6 +71,13 @@ const ProjectInfo = ({ project }: Props) => {
       </Space>
       <Divider className="my-6! border-[#474141]!" />
       <Paragraph className="mt-8 text-[#cac3c3]!"> {t(project.textKey)} </Paragraph>
+      <Link
+        className="similar-project-link"
+        to={`/contact?project=${encodeURIComponent(project.id)}`}
+      >
+        {t("project.requestSimilar")}
+        <span aria-hidden="true">↗</span>
+      </Link>
     </Card>
   );
 };

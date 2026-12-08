@@ -9,6 +9,8 @@ export type ContactItemProps = {
 
 export interface ProjectGalleryProps {
   images: string[];
+  plans?: string[];
+  title: string;
 }
 
 export type InfoItem = {

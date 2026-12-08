@@ -20,7 +20,11 @@ const ProjectDetail = () => {
       </div>
       <div className="project-detail-grid">
         <ProjectInfo project={project} />
-        <ProjectGallery images={project.images} />
+        <ProjectGallery
+          images={project.images}
+          plans={project.plans}
+          title={t(project.titleKey)}
+        />
       </div>
     </main>
   );

@@ -1,14 +1,19 @@
 import { useEffect } from "react";
 import { Row, Col } from "antd";
+import { useSearchParams } from "react-router";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useTranslation } from "react-i18next";
 import { contactData } from "../../components/contact/data";
 import ContactItem from "../../components/contact/Contact";
+import { slides } from "../../components/projects/projectsData";
 import "./Contact.css";
 
 const Contact = () => {
   const { t } = useTranslation();
+  const [searchParams] = useSearchParams();
+  const requestedProject = slides.find((project) => project.id === searchParams.get("project"));
+  const projectEmail = contactData.find((item) => item.type === "email");
   const photoUrl = "/113.png";
 
   useEffect(() => {
@@ -32,6 +37,18 @@ const Contact = () => {
               <span className="contact-eyebrow">{t("contact.eyebrow")}</span>
               <h1 className="sr-only">{t("ContactMe")}</h1>
               <p>{t("contact.text")}</p>
+              {requestedProject && projectEmail && (
+                <div className="contact-project-cta">
+                  <p>{t("contact.projectPrompt", { project: t(requestedProject.titleKey) })}</p>
+                  <a
+                    className="contact-project-link"
+                    href={`${projectEmail.href}?subject=${encodeURIComponent(t("contact.projectEmailSubject", { project: t(requestedProject.titleKey) }))}&body=${encodeURIComponent(t("contact.projectEmailBody", { project: t(requestedProject.titleKey) }))}`}
+                  >
+                    {t("contact.projectEmail")}
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              )}
               <div className="contact-list">
                 {contactData.map((item) => (
                   <ContactItem key={item.type} {...item} />
