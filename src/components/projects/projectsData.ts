@@ -1,4 +1,4 @@
-export type ProjectCategory = "architecture" | "interior" | "spatial";
+export type ProjectCategory = "architecture" | "interior";
 
 export type Project = {
   id: string;

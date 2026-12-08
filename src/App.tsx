@@ -10,6 +10,7 @@ import "aos/dist/aos.css";
 const Home = lazy(() => import("./pages/home/Home"));
 const About = lazy(() => import("./pages/about/about"));
 const Contact = lazy(() => import("./pages/contact/contact"));
+const Projects = lazy(() => import("./pages/project/Projects"));
 const ProjectDetail = lazy(() => import("./pages/project/ProjectDetail"));
 
 function App() {
@@ -31,6 +32,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/projects" element={<Projects />} />
             <Route path="/project/:id" element={<ProjectDetail />} />
           </Routes>
         </Suspense>

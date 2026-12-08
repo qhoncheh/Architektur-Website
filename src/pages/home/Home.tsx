@@ -1,22 +1,17 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
-import { slides, type ProjectCategory } from "../../components/projects/projectsData";
+import { slides } from "../../components/projects/projectsData";
 import HomeAssistant from "../../components/layout/HomeAssistant";
 import "./Home.css";
 
 const heroVideos = ["/video/villa-hero.mp4", "/video/22.mp4"];
-const projectFilters = ["all", "architecture", "interior", "spatial"] as const;
 
 const Arrow = () => <span aria-hidden="true" className="arrow-icon">↗</span>;
 
 const Home = () => {
   const { t } = useTranslation();
   const [activeVideoIndex, setActiveVideoIndex] = useState(0);
-  const [activeCategory, setActiveCategory] = useState<"all" | ProjectCategory>("all");
-  const filteredProjects = activeCategory === "all"
-    ? slides
-    : slides.filter((project) => project.categories.includes(activeCategory));
 
   const playNextHeroVideo = () => {
     setActiveVideoIndex((currentIndex) => (currentIndex + 1) % heroVideos.length);
@@ -33,7 +28,7 @@ const Home = () => {
     }, { threshold: 0.12 });
     document.querySelectorAll(".reveal-up").forEach((element) => observer.observe(element));
     return () => observer.disconnect();
-  }, [activeCategory]);
+  }, []);
 
   return (
     <div className="home-page">
@@ -74,21 +69,8 @@ const Home = () => {
 
       <section className="projects-section section-shell" id="projects">
         <div className="section-heading reveal-up"><div><span className="section-label">{t("home.selected")}</span><h2>{t("home.selectedTitle").split("|")[0]}<br /><em>{t("home.selectedTitle").split("|")[1]}</em></h2></div><p>{t("home.selectedText")}</p></div>
-        <div className="project-filters" role="group" aria-label={t("home.projectFilters.label")}>
-          {projectFilters.map((category) => (
-            <button
-              key={category}
-              type="button"
-              className={`project-filter${activeCategory === category ? " is-active" : ""}`}
-              aria-pressed={activeCategory === category}
-              onClick={() => setActiveCategory(category)}
-            >
-              {t(`home.projectFilters.${category}`)}
-            </button>
-          ))}
-        </div>
         <div className="project-grid">
-          {filteredProjects.map((project) => {
+          {slides.slice(0, 4).map((project) => {
             const projectNumber = slides.indexOf(project) + 1;
             return (
             <Link to={`/project/${encodeURIComponent(project.id)}`} className={`project-card project-card-${projectNumber} reveal-up`} key={project.id}>
@@ -97,9 +79,11 @@ const Home = () => {
             </Link>
             );
           })}
-          {filteredProjects.length === 0 && (
-            <p className="project-empty">{t("home.projectFilters.empty")}</p>
-          )}
+        </div>
+        <div className="projects-actions">
+          <Link to="/projects" className="all-projects-link">
+            {t("home.viewAllProjects")} <Arrow />
+          </Link>
         </div>
         <div className="projects-endnote"><span>{t("home.projectsNote")}</span><span>{t("home.projectsEnd")}</span></div>
       </section>
