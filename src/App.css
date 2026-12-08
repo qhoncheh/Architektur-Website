@@ -181,3 +181,13 @@ html[lang="fa"] .home-page .services-content h2{
     font-size:clamp(30px,9vw,42px);
   }
 }
+
+@media(min-width:641px){
+  html[dir="rtl"] .home-page .services-section{
+    grid-template-columns:.8fr 1.2fr;
+  }
+}
+
+.site-footer p{
+  font-size:12px;
+}
