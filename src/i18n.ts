@@ -172,7 +172,7 @@ const resources = {
       },
       projectsPage: {
         kicker: "پروژه‌های منتخب",
-        title: "همه پروژه‌ها",
+        title: "پروژه‌ها",
         description: "پروژه‌های معماری و طراحی داخلی استودیو را ببینید.",
       },
       contact: {
