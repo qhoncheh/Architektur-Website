@@ -137,7 +137,7 @@ html[lang="fa"] .home-page .services-content h2{
 }
 
 .home-page .section-heading h2{
-  font-size:clamp(34px,4vw,58px);
+  font-size:clamp(25px,3.3vw,30px);
   line-height:1.02;
   letter-spacing:-.04em;
 }
@@ -175,7 +175,7 @@ html[lang="fa"] .home-page .services-content h2{
 }
 @media(max-width:640px){
   .home-page .section-heading h2{
-    font-size:clamp(30px,9vw,42px);
+    font-size:clamp(27px,7vw,34px);
   }
   .home-page .intro-grid h2{
     font-size:clamp(30px,9vw,42px);
@@ -229,7 +229,7 @@ html[lang="fa"] .home-page .services-content h2{
   min-width:0;
 }
 .project-gallery-main{
-  height:clamp(280px,44vw,620px);
+  height:clamp(240px,34vw,480px);
   margin-bottom:16px;
   overflow:hidden;
   border-radius:8px;
@@ -309,7 +309,7 @@ html[lang="fa"] .home-page .services-content h2{
     font-size:8px;
   }
   .project-gallery-main{
-    height:clamp(270px,90vw,440px);
+    height:clamp(220px,70vw,340px);
   }
   .project-gallery-thumb{
     height:76px;

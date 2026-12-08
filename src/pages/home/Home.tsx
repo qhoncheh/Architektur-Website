@@ -68,7 +68,7 @@ const Home = () => {
       </section>
 
       <section className="projects-section section-shell" id="projects">
-        <div className="section-heading reveal-up"><div><span className="section-label">{t("home.selected")}</span><h2>{t("home.selectedTitle").split("|")[0]}<br /><em>{t("home.selectedTitle").split("|")[1]}</em></h2></div><p>{t("home.selectedText")}</p></div>
+        <div className="section-heading reveal-up"><div><span className="section-label">{t("home.selected")}</span><h2>{t("home.selectedTitle").split("|")[0]}<br /><em>{t("home.selectedTitle").split("|")[1]}</em></h2></div></div>
         <div className="project-grid">
           {slides.slice(0, 4).map((project) => {
             const projectNumber = slides.indexOf(project) + 1;
