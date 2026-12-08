@@ -26,7 +26,7 @@ const Home = () => {
         }
       });
     }, { threshold: 0.12 });
-    document.querySelectorAll(".reveal-up").forEach((element) => observer.observe(element));
+    document.querySelectorAll(".reveal-up, .reveal-image").forEach((element) => observer.observe(element));
     return () => observer.disconnect();
   }, []);
 
@@ -64,7 +64,7 @@ const Home = () => {
             <Link to="/about" className="text-link">{t("menu.about")} <Arrow /></Link>
           </div>
         </div>
-        <div className="intro-note"><span>{t("home.noteOne")}</span><span>{t("home.noteTwo")}</span></div>
+        <div className="intro-note reveal-up"><span>{t("home.noteOne")}</span><span>{t("home.noteTwo")}</span></div>
       </section>
 
       <section className="projects-section section-shell" id="projects">
@@ -73,7 +73,12 @@ const Home = () => {
           {slides.slice(0, 4).map((project) => {
             const projectNumber = slides.indexOf(project) + 1;
             return (
-            <Link to={`/project/${encodeURIComponent(project.id)}`} className={`project-card project-card-${projectNumber} reveal-up`} key={project.id}>
+            <Link
+              to={`/project/${encodeURIComponent(project.id)}`}
+              className={`project-card project-card-${projectNumber} reveal-up`}
+              key={project.id}
+              style={{ transitionDelay: `${(projectNumber - 1) * 120}ms` }}
+            >
               <div className="project-image-wrap"><img src={project.images[0]} alt={t(project.titleKey)} loading={projectNumber === 1 ? "eager" : "lazy"} /><span className="project-open"><Arrow /></span><span className="project-number">0{projectNumber}</span></div>
               <div className="project-caption"><div><h3>{t(project.titleKey)}</h3><p>{t(project.subtitleKey)}</p></div><span>{t(`project.${project.translationKey}.location`)}</span></div>
             </Link>
@@ -85,13 +90,13 @@ const Home = () => {
             {t("home.viewAllProjects")} <Arrow />
           </Link>
         </div>
-        <div className="projects-endnote"><span>{t("home.projectsNote")}</span><span>{t("home.projectsEnd")}</span></div>
+        <div className="projects-endnote reveal-up"><span>{t("home.projectsNote")}</span><span>{t("home.projectsEnd")}</span></div>
       </section>
 
       <section className="services-section">
-        <div className="services-image" />
+        <div className="services-image reveal-image" />
         <div className="services-content reveal-up"><span className="section-label">{t("home.services")}</span><h2>{t("home.servicesTitle").split("|")[0]}<br /><em>{t("home.servicesTitle").split("|")[1]}</em></h2><p>{t("home.servicesText")}</p>
-          <div className="service-list"><div><span>01</span><span>{t("home.serviceArchitecture")}</span><span>↗</span></div><div><span>02</span><span>{t("home.serviceInterior")}</span><span>↗</span></div><div><span>03</span><span>{t("home.serviceSpatial")}</span><span>↗</span></div></div>
+          <div className="service-list"><div className="reveal-up" style={{ transitionDelay: "100ms" }}><span>01</span><span>{t("home.serviceArchitecture")}</span><span>↗</span></div><div className="reveal-up" style={{ transitionDelay: "200ms" }}><span>02</span><span>{t("home.serviceInterior")}</span><span>↗</span></div><div className="reveal-up" style={{ transitionDelay: "300ms" }}><span>03</span><span>{t("home.serviceSpatial")}</span><span>↗</span></div></div>
         </div>
       </section>
 
