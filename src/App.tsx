@@ -23,7 +23,7 @@ function App() {
   }, [i18n.language, i18n.resolvedLanguage, t]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#070707] text-[#e7e7e7]">
+    <div className="min-h-screen  flex flex-col bg-[#070707] text-[#e7e7e7]">
       <Header />
       <main className="flex-1">
         <Suspense fallback={<Loading />}>
