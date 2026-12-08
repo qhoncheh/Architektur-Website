@@ -14,6 +14,19 @@ const Contact = () => {
   const [searchParams] = useSearchParams();
   const requestedProject = slides.find((project) => project.id === searchParams.get("project"));
   const projectEmail = contactData.find((item) => item.type === "email");
+  const projectTitle = requestedProject ? t(requestedProject.titleKey) : "";
+  const emailSubject = requestedProject
+    ? t("contact.projectEmailSubject", { project: projectTitle })
+    : "";
+  const emailBody = requestedProject
+    ? t("contact.projectEmailBody", { project: projectTitle })
+    : "";
+  const gmailComposeUrl = new URL("https://mail.google.com/mail/");
+  gmailComposeUrl.searchParams.set("view", "cm");
+  gmailComposeUrl.searchParams.set("fs", "1");
+  if (projectEmail) gmailComposeUrl.searchParams.set("to", projectEmail.value);
+  gmailComposeUrl.searchParams.set("su", emailSubject);
+  gmailComposeUrl.searchParams.set("body", emailBody);
   const photoUrl = "/113.png";
 
   useEffect(() => {
@@ -42,10 +55,18 @@ const Contact = () => {
                   <p>{t("contact.projectPrompt", { project: t(requestedProject.titleKey) })}</p>
                   <a
                     className="contact-project-link"
-                    href={`${projectEmail.href}?subject=${encodeURIComponent(t("contact.projectEmailSubject", { project: t(requestedProject.titleKey) }))}&body=${encodeURIComponent(t("contact.projectEmailBody", { project: t(requestedProject.titleKey) }))}`}
+                    href={gmailComposeUrl.toString()}
+                    target="_blank"
+                    rel="noreferrer"
                   >
                     {t("contact.projectEmail")}
                     <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    className="contact-project-fallback"
+                    href={`${projectEmail.href}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`}
+                  >
+                    {t("contact.projectEmailFallback")}
                   </a>
                 </div>
               )}

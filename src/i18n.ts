@@ -46,7 +46,7 @@ const resources = {
       contact: {
         kicker: "04 / GET IN TOUCH", prompt: "HAVE A PROJECT IN MIND?", eyebrow: "LET’S MAKE SPACE FOR IT",
         text: "For new projects, collaborations, or simply to say hello, get in touch.", imageAlt: "Architecture and interior design by Ghazaleh Ataei",
-        projectPrompt: "Interested in a project similar to {{project}}?", projectEmail: "Start an inquiry",
+        projectPrompt: "Interested in a project similar to {{project}}?", projectEmail: "Continue with Gmail", projectEmailFallback: "Use the default email app",
         projectEmailSubject: "Project inquiry inspired by {{project}}", projectEmailBody: "Hello, I am interested in a project similar to {{project}}. Could you tell me more?",
         availability: "AVAILABLE FOR SELECT PROJECTS", location: "MAZANDARAN · IRAN",
       },
@@ -104,7 +104,7 @@ const resources = {
       },
       contact: {
         kicker: "04 / KONTAKT", prompt: "SIE PLANEN EIN PROJEKT?", eyebrow: "RAUM DAFÜR SCHAFFEN", text: "Für neue Projekte, Kooperationen oder einfach einen freundlichen Gruß – nehmen Sie Kontakt auf.",
-        projectPrompt: "Interessieren Sie sich für ein Projekt ähnlich wie {{project}}?", projectEmail: "Anfrage senden",
+        projectPrompt: "Interessieren Sie sich für ein Projekt ähnlich wie {{project}}?", projectEmail: "Mit Gmail fortfahren", projectEmailFallback: "Standard-E-Mail-App verwenden",
         projectEmailSubject: "Projektanfrage inspiriert von {{project}}", projectEmailBody: "Guten Tag, ich interessiere mich für ein Projekt ähnlich wie {{project}}. Können Sie mir weitere Informationen geben?",
         imageAlt: "Architektur und Innenarchitektur von Ghazaleh Ataei", availability: "OFFEN FÜR AUSGEWÄHLTE PROJEKTE", location: "MAZANDARAN · IRAN",
       },
@@ -162,7 +162,7 @@ const resources = {
       },
       contact: {
         kicker: "۰۴ / ارتباط با ما", prompt: "پروژه‌ای در ذهن دارید؟", eyebrow: "برای آن فضا بسازیم", text: "برای پروژه‌های جدید، همکاری یا حتی یک سلام ساده، با من در ارتباط باشید.",
-        projectPrompt: "به پروژه‌ای مشابه «{{project}}» علاقه‌مندید؟", projectEmail: "ارسال درخواست",
+        projectPrompt: "به پروژه‌ای مشابه «{{project}}» علاقه‌مندید؟", projectEmail: "ادامه با Gmail", projectEmailFallback: "استفاده از برنامه ایمیل پیش‌فرض",
         projectEmailSubject: "درخواست پروژه مشابه «{{project}}»", projectEmailBody: "سلام، به طراحی پروژه‌ای مشابه «{{project}}» علاقه‌مندم. لطفاً اطلاعات بیشتری در اختیارم بگذارید.",
         imageAlt: "معماری و طراحی داخلی اثر غزاله عطایی", availability: "پذیرای پروژه‌های منتخب", location: "مازندران · ایران",
       },

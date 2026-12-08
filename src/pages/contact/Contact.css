@@ -78,6 +78,19 @@
   color: #c6ae8c;
 }
 
+.contact-project-fallback {
+  display: inline-block;
+  margin-inline-start: 18px;
+  color: #aaa79e;
+  font-size: 10px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.contact-project-fallback:hover {
+  color: #f4f1e9;
+}
+
 .contact-list {
   border-top: 1px solid #37362f;
 }
