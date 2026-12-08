@@ -37,6 +37,13 @@
   line-height:1.7;
   letter-spacing:.11em;
 }
+html[lang="en"] .circle-link,
+html[lang="de"] .circle-link{
+  padding-inline-start:10px;
+  gap:2px;
+  font-size:9px;
+  letter-spacing:.08em;
+}
 
 @media(max-width:900px){
   .hero-copy{
@@ -56,6 +63,11 @@
     height:104px;
     margin-top:26px;
     font-size:9px;
+  }
+  html[lang="en"] .circle-link,
+  html[lang="de"] .circle-link{
+    padding-inline-start:8px;
+    font-size:8px;
   }
 }
 
