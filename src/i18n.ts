@@ -31,7 +31,7 @@ const resources = {
         text: "For me, architecture is much more than designing a building—it is a process of shaping spaces that enhance people's quality of life. In every project, I strive to create a balanced harmony between the client's requirements, the site's characteristics, and the aesthetic principles of architecture. With a flexible design approach and experience in various architectural styles, my goal is to develop designs that have a compelling visual identity, are functionally thoughtful, and meet the real-world demands of execution. I view each project as an opportunity to create sustainable, characterful, and user-oriented spaces through creative and precise planning.",
       },
       home: {
-        heroLabel: "Featured architecture project", studio: "INDEPENDENT ARCHITECTURE STUDIO", location: "MAZANDARAN · IRAN",
+        heroLabel: "Featured architecture project", studio: "INDEPENDENT ARCHITECTURE STUDIO",
         description: "We shape considered spaces for living, gathering and belonging.", exploreLabel: "Explore selected work", explore: "EXPLORE THE WORK",
         scroll: "SCROLL TO DISCOVER", category: "RESIDENTIAL · INTERIORS · OBJECTS",
         approach: "01 / OUR APPROACH", approachTitle: "DESIGNING A SENSE OF PLACE", introTitle: "Less, but|more meaningful.",
@@ -53,7 +53,7 @@ const resources = {
         text: "For new projects, collaborations, or simply to say hello, get in touch.", imageAlt: "Architecture and interior design by Ghazaleh Ataei",
         projectPrompt: "Interested in a project similar to {{project}}?", projectEmail: "Continue with Gmail", projectEmailFallback: "Use the default email app",
         projectEmailSubject: "Project inquiry inspired by {{project}}", projectEmailBody: "Hello, I am interested in a project similar to {{project}}. Could you tell me more?",
-        availability: "AVAILABLE FOR SELECT PROJECTS", location: "MAZANDARAN · IRAN",
+        availability: "AVAILABLE FOR SELECT PROJECTS",
       },
       project: {
         selected: "SELECTED PROJECT", location: "Location", LandArea: "Land area", BuiltArea: "Built area", Year: "Year", Completion: "Completion", DesignBy: "Design", Architect: "Architect", sqm: "sqm",
@@ -95,7 +95,7 @@ const resources = {
         text: "Architektur ist für mich weit mehr als das Entwerfen eines Gebäudes – sie ist ein Prozess, Räume zu gestalten, die die Lebensqualität der Menschen verbessern. In jedem Projekt strebe ich ein ausgewogenes Zusammenspiel zwischen den Anforderungen der Auftraggebenden, den Besonderheiten des Ortes und den ästhetischen Prinzipien der Architektur an. Mit einem flexiblen Gestaltungsansatz und Erfahrung in unterschiedlichen Architekturstilen entwickle ich Entwürfe mit einer überzeugenden visuellen Identität, durchdachter Funktionalität und einem klaren Blick auf die praktische Umsetzung. Jedes Projekt ist eine Gelegenheit, durch kreative und präzise Planung nachhaltige, charakterstarke und nutzungsorientierte Räume zu schaffen.",
       },
       home: {
-        heroLabel: "Ausgewähltes Architekturprojekt", studio: "UNABHÄNGIGES ARCHITEKTURSTUDIO", location: "MAZANDARAN · IRAN",
+        heroLabel: "Ausgewähltes Architekturprojekt", studio: "UNABHÄNGIGES ARCHITEKTURSTUDIO",
         description: "Wir gestalten durchdachte Räume zum Leben, Zusammenkommen und Wohlfühlen.", exploreLabel: "Ausgewählte Projekte entdecken", explore: "PROJEKTE ENTDECKEN",
         scroll: "WEITER ENTDECKEN", category: "WOHNEN · INNENRÄUME · OBJEKTE",
         approach: "01 / UNSER ANSATZ", approachTitle: "EIN GEFÜHL FÜR DEN ORT SCHAFFEN", introTitle: "Weniger, aber|bedeutungsvoller.",
@@ -116,7 +116,7 @@ const resources = {
         kicker: "04 / KONTAKT", prompt: "SIE PLANEN EIN PROJEKT?", eyebrow: "RAUM DAFÜR SCHAFFEN", text: "Für neue Projekte, Kooperationen oder einfach einen freundlichen Gruß – nehmen Sie Kontakt auf.",
         projectPrompt: "Interessieren Sie sich für ein Projekt ähnlich wie {{project}}?", projectEmail: "Mit Gmail fortfahren", projectEmailFallback: "Standard-E-Mail-App verwenden",
         projectEmailSubject: "Projektanfrage inspiriert von {{project}}", projectEmailBody: "Guten Tag, ich interessiere mich für ein Projekt ähnlich wie {{project}}. Können Sie mir weitere Informationen geben?",
-        imageAlt: "Architektur und Innenarchitektur von Ghazaleh Ataei", availability: "OFFEN FÜR AUSGEWÄHLTE PROJEKTE", location: "MAZANDARAN · IRAN",
+        imageAlt: "Architektur und Innenarchitektur von Ghazaleh Ataei", availability: "OFFEN FÜR AUSGEWÄHLTE PROJEKTE", 
       },
       project: {
         selected: "AUSGEWÄHLTES PROJEKT", location: "Standort", LandArea: "Grundstücksfläche", BuiltArea: "Bebaute Fläche", Year: "Jahr", Completion: "Fertigstellung", DesignBy: "Entwurf", Architect: "Architektin", sqm: "m²",
@@ -158,7 +158,7 @@ const resources = {
         text: "برای من، معماری بسیار فراتر از طراحی یک ساختمان است؛ فرایند شکل‌دادن به فضاهایی است که کیفیت زندگی مردم را ارتقا می‌دهند. در هر پروژه می‌کوشم میان نیازهای کارفرما، ویژگی‌های بستر و اصول زیبایی‌شناسی معماری هماهنگی ایجاد کنم. با رویکردی منعطف و تجربه در سبک‌های گوناگون معماری، هدفم خلق طرح‌هایی با هویت بصری متمایز، عملکردی سنجیده و قابل‌اجراست. هر پروژه فرصتی است تا با برنامه‌ریزی خلاقانه و دقیق، فضاهایی پایدار، شخصیت‌مند و متناسب با نیاز کاربران خلق کنم.",
       },
       home: {
-        heroLabel: "پروژه منتخب معماری", studio: "استودیوی مستقل معماری", location: "مازندران · ایران",
+        heroLabel: "پروژه منتخب معماری", studio: "استودیوی مستقل معماری", 
         description: "فضاهایی سنجیده برای زندگی، گردهم‌آمدن و احساس تعلق طراحی می‌کنیم.", exploreLabel: "مشاهده پروژه‌های منتخب", explore: "مشاهده پروژه‌ها",
         scroll: "برای کشف بیشتر پیمایش کنید", category: "مسکونی · طراحی داخلی · اشیا",
         approach: "۰۱ / رویکرد ما", approachTitle: "طراحی با درک هویت مکان", introTitle: "کمتر، اما  | معنادارتر.",
@@ -179,7 +179,7 @@ const resources = {
         kicker: "۰۴ / ارتباط با ما", prompt: "پروژه‌ای در ذهن دارید؟", eyebrow: "برای آن فضا بسازیم", text: "برای پروژه‌های جدید، همکاری یا حتی یک سلام ساده، با من در ارتباط باشید.",
         projectPrompt: "به پروژه‌ای مشابه «{{project}}» علاقه‌مندید؟", projectEmail: "ادامه با Gmail", projectEmailFallback: "استفاده از برنامه ایمیل پیش‌فرض",
         projectEmailSubject: "درخواست پروژه مشابه «{{project}}»", projectEmailBody: "سلام، به طراحی پروژه‌ای مشابه «{{project}}» علاقه‌مندم. لطفاً اطلاعات بیشتری در اختیارم بگذارید.",
-        imageAlt: "معماری و طراحی داخلی اثر غزاله عطایی", availability: "پذیرای پروژه‌های منتخب", location: "مازندران · ایران",
+        imageAlt: "معماری و طراحی داخلی اثر غزاله عطایی", availability: "پذیرای پروژه‌های منتخب",
       },
       project: {
         selected: "پروژه منتخب", location: "موقعیت", LandArea: "مساحت زمین", BuiltArea: "زیربنا", Year: "سال", Completion: "پایان پروژه", DesignBy: "طراحی", Architect: "معمار", sqm: "مترمربع",
