@@ -36,7 +36,7 @@ function App() {
             <Route path="/project/:id" element={<ProjectDetail />} />
           </Routes>
         </Suspense>
-      </main>
+      </main> 
       <Footer />
     </div>   
   );
