@@ -159,8 +159,8 @@
   position: relative;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  width: calc(524 * var(--u));
-  height: calc(86 * var(--u));
+  width: calc(260 * var(--u));
+  height: calc(72 * var(--u));
   padding: calc(2 * var(--u));
   border-radius: calc(16 * var(--u));
   overflow: hidden;
@@ -191,7 +191,7 @@
 }
 .lumen-toggle b,
 .lumen-toggle small { position: relative; color: color-mix(in srgb, #1c2316 calc(var(--on) * 100%), #fff); }
-.lumen-toggle b { font-size: calc(23 * var(--u)); font-weight: 500; letter-spacing: -.012em; }
+.lumen-toggle b { font-size: calc(17 * var(--u)); font-weight: 500; letter-spacing: -.012em; }
 .lumen-toggle small { font-size: calc(15 * var(--u)); opacity: .72; }
 .lumen-toggle button:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 .lumen-morning { --on: calc(1 - var(--k)); }
@@ -217,8 +217,8 @@
   .lumen-ground img,
   .lumen-cutout { object-position: 72% 62% !important; }
   .lumen-dock { width: 100%; padding: 0 16px 24px; }
-  .lumen-toggle { width: 100%; max-width: 440px; height: 74px; }
-  .lumen-toggle b { font-size: 19px; }
+  .lumen-toggle { width: 220px; max-width: 220px; height: 68px; }
+  .lumen-toggle b { font-size: 14px; }
   .lumen-toggle small { font-size: 13px; }
   .lumen-caption { font-size: 14px; max-width: 360px; }
   .lumen-caption br { display: none; }

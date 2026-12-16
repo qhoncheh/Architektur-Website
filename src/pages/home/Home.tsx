@@ -8,10 +8,21 @@ import "./Home.css";
 const Arrow = () => <span aria-hidden="true" className="arrow-icon">↗</span>;
 
 const Home = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const heroRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [night, setNight] = useState(true);
+  const language = i18n.resolvedLanguage ?? i18n.language;
+  const timeLabels = language === "fa"
+    ? { day: "روز", night: "شب" }
+    : language === "de"
+      ? { day: "Tag", night: "Nacht" }
+      : { day: "Day", night: "Night" };
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("lumen-day", !night);
+    return () => document.documentElement.classList.remove("lumen-day");
+  }, [night]);
 
   useEffect(() => {
     const hero = heroRef.current;
@@ -229,30 +240,11 @@ const Home = () => {
         <div className="lumen-tilt" />
         <canvas className="lumen-fog" ref={canvasRef} aria-hidden="true" />
         <div className="lumen-ui">
-          <header className="lumen-bar">
-            <a className="lumen-logo" href="/" aria-label="Ghazaleh Ataei home">
-              <svg viewBox="0 0 40 40" aria-hidden="true">
-                <g className="lumen-rays">
-                  <path id="lumen-ray" d="M18.3 3.5h3.4l.9 8.4h-5.2Z" />
-                  {[30,60,90,120,150,180,210,240,270,300,330].map((rotation) => <use key={rotation} href="#lumen-ray" transform={`rotate(${rotation} 20 20)`} />)}
-                </g>
-              </svg>
-              Ghazaleh Ataei
-            </a>
-            <ul className="lumen-links">
-              <li><Link to="/projects">Projects</Link></li>
-              <li><Link to="/#projects">Our Cases</Link></li>
-              <li><Link to="/about">About Us</Link></li>
-              <li><Link to="/contact">Contact</Link></li>
-              <li><a href="#intro">Resources</a></li>
-            </ul>
-            <div className="lumen-side"><Link to="/contact">Customers</Link><Link className="lumen-cta" to="/contact">Get an Instant Quote</Link></div>
-          </header>
           {/* <h1><span className="lumen-line-one">$0 Electricity Bills</span><span><i>for the next</i> <span className="lumen-years">7 Years</span></span></h1> */}
           <div className="lumen-dock">
             <div className="lumen-toggle" role="group" aria-label="Time of day">
-              <button className="lumen-morning" type="button" aria-pressed={!night} onClick={() => (window as Window & { __lumenPick?: (next: boolean) => void }).__lumenPick?.(false)}><b>ِDay</b><small></small></button>
-              <button className="lumen-night" type="button" aria-pressed={night} onClick={() => (window as Window & { __lumenPick?: (next: boolean) => void }).__lumenPick?.(true)}><b>Night</b><small></small></button>
+              <button className="lumen-morning" type="button" aria-pressed={!night} onClick={() => (window as Window & { __lumenPick?: (next: boolean) => void }).__lumenPick?.(false)}><b>{timeLabels.day}</b></button>
+              <button className="lumen-night" type="button" aria-pressed={night} onClick={() => (window as Window & { __lumenPick?: (next: boolean) => void }).__lumenPick?.(true)}><b>{timeLabels.night}</b></button>
             </div>
             {/* <p className="lumen-caption">Forget the energy market, weather conditions and seasons. Our Smart<br />Controller guarantees you get no electricity bill for seven years.</p> */}
           </div>
