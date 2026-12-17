@@ -10,7 +10,7 @@ const AboutImage = () => {
         src={photoUrl}
         alt={t("about.imageAlt")}
       />
-      <figcaption><span>GHAZALEH ATAEI</span><span>{t("about.imageCaption")}</span></figcaption>
+      <figcaption><span>GHAZALEH ATAEI</span></figcaption>
     </figure>
   );
 };

@@ -27,7 +27,7 @@ const resources = {
       about: {
         kicker: "01 / THE STUDIO", descriptor: "INDEPENDENT ARCHITECTURE · MAZANDARAN, IRAN",
         eyebrow: "SPACES WITH A SENSE OF PLACE", noteOne: "THOUGHTFUL BY DESIGN.", noteTwo: "TIMELESS BY NATURE.",
-        imageAlt: "Architecture studio portrait", imageCaption: "ARCHITECTURE & INTERIORS",
+        imageAlt: "Architecture studio portrait",
         text: "For me, architecture is much more than designing a building—it is a process of shaping spaces that enhance people's quality of life. In every project, I strive to create a balanced harmony between the client's requirements, the site's characteristics, and the aesthetic principles of architecture. With a flexible design approach and experience in various architectural styles, my goal is to develop designs that have a compelling visual identity, are functionally thoughtful, and meet the real-world demands of execution. I view each project as an opportunity to create sustainable, characterful, and user-oriented spaces through creative and precise planning.",
       },
       home: {
@@ -132,9 +132,9 @@ const resources = {
   fa: {
     translation: {
       language: { label: "زبان", fa: "فارسی", en: "English", de: "Deutsch" },
-      siteTitle: "غزاله عطایی | معماری و طراحی داخلی",
+      // siteTitle: "غزاله عطایی | معماری و طراحی داخلی",
       menu: { projects: "پروژه‌ها", about: "درباره ما", contact: "تماس", downloadCV: "دانلود رزومه", toggle: "باز و بسته کردن منو" },
-      brand: { home: "صفحه اصلی غزاله عطایی", tagline: "معماری و طراحی داخلی", footerTagline: "معماری · طراحی داخلی · اشیا" },
+      brand: { home: "صفحه اصلی غزاله عطایی",footerTagline: "معماری · طراحی داخلی · اشیا" },
       assistant: {
         title: "دستیار استودیو", status: "همراه شما هستم", open: "باز کردن دستیار استودیو", close: "بستن دستیار استودیو",
         send: "ارسال پیام", placeholder: "سؤالتان را بپرسید...", contactLink: "رفتن به صفحه تماس",
@@ -154,7 +154,7 @@ const resources = {
       about: {
         kicker: "۰۱ / استودیو", descriptor: "استودیوی مستقل معماری · مازندران، ایران",
         eyebrow: "فضاهایی با هویت و معنا", noteOne: "طراحی‌شده با دقت.", noteTwo: "ماندگار همچون طبیعت.",
-        imageAlt: "پرتره در استودیوی معماری", imageCaption: "معماری و طراحی داخلی",
+        imageAlt: "پرتره در استودیوی معماری", 
         text: "برای من، معماری بسیار فراتر از طراحی یک ساختمان است؛ فرایند شکل‌دادن به فضاهایی است که کیفیت زندگی مردم را ارتقا می‌دهند. در هر پروژه می‌کوشم میان نیازهای کارفرما، ویژگی‌های بستر و اصول زیبایی‌شناسی معماری هماهنگی ایجاد کنم. با رویکردی منعطف و تجربه در سبک‌های گوناگون معماری، هدفم خلق طرح‌هایی با هویت بصری متمایز، عملکردی سنجیده و قابل‌اجراست. هر پروژه فرصتی است تا با برنامه‌ریزی خلاقانه و دقیق، فضاهایی پایدار، شخصیت‌مند و متناسب با نیاز کاربران خلق کنم.",
       },
       home: {
