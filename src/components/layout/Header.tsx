@@ -29,7 +29,7 @@ const Header = () => {
     };
   }, []);
   const links = [
-    { label: t("menu.projects"), href: "/#projects" },
+    { label: t("menu.projects"), href: "/projects" },
     { label: t("menu.about"), href: "/about" },
     { label: t("menu.contact"), href: "/contact" },
   ];
@@ -45,9 +45,9 @@ const Header = () => {
       </button>
       <nav className={`header-nav${menuOpen ? " is-open" : ""}`} aria-label={t("menu.toggle")}>
         {links.map((link) => (
-          <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className={location.pathname === link.href ? "is-active" : ""}>
+          <Link key={link.href} to={link.href} onClick={() => setMenuOpen(false)} className={location.pathname === link.href ? "is-active" : ""}>
             {link.label}
-          </a>
+          </Link>
         ))}
         <label className="language-select-wrap">
           <span className="sr-only">{t("language.label")}</span>
