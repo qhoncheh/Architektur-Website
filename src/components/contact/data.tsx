@@ -25,12 +25,12 @@ export const contactData = [
     href: "https://www.linkedin.com/in/ghazaleh-ataei-b54829192/",
     icon: LinkedinOutlined,
   },
-  {
-    type: "telegram",
-    value: "@ghazaleh_ataei",
-    href: "https://t.me/ghazaleh_ataei",
-    icon: FaTelegramPlane,
-  },
+  // {
+  //   type: "telegram",
+  //   value: "@ghazaleh_ataei",
+  //   href: "https://t.me/ghazaleh_ataei",
+  //   icon: FaTelegramPlane,
+  // },
   {
     type: "email",
     value: "ghazalehataei.architect@gmail.com",

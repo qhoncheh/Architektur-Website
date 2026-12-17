@@ -35,7 +35,7 @@ const Home = () => {
     hero.style.setProperty("--dip", "0");
 
     const gl = canvas.getContext("webgl2", { alpha: true, premultipliedAlpha: true, antialias: false });
-    let uniforms: Record<string, WebGLUniformLocation | null> = {};
+    const uniforms: Record<string, WebGLUniformLocation | null> = {};
     if (gl) {
       const vertex = `#version 300 es
         void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}`;
@@ -224,20 +224,9 @@ const Home = () => {
     <div className="home-page">
       <section className="lumen-hero" ref={heroRef} aria-label={t("home.heroLabel")}>
         <div className="lumen-sky" aria-hidden="true">
-          <img src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040343_a73684b4-3f71-4613-a843-c8be80fb1211.png&amp;w=1600&amp;q=80" alt="" />
-          <img className="lumen-sky-night" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040308_f31964ab-ed8e-4ea4-90eb-3226c0859936.png&amp;w=1600&amp;q=80" alt="" />
+          <img className="lumen-sky-day" src="/روز.png" alt="" />
+          <img className="lumen-sky-night" src="/شب.png" alt="" />
         </div>
-        <div className="lumen-home" aria-hidden="true">
-          <div className={`lumen-set${night ? "" : " is-on"}`}>
-            <div className="lumen-ground"><img src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040259_1be34093-835e-4de4-b3a8-f875e6a74591.png&amp;w=2560&amp;q=85" alt="" /></div>
-            <img className="lumen-cutout" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040416_e3b05fa4-cc80-4a43-afde-8a0a053933e9.png&amp;w=2560&amp;q=85" alt="A charcoal farmhouse with solar panels in soft morning light" />
-          </div>
-          <div className={`lumen-set${night ? " is-on" : ""}`}>
-            <div className="lumen-ground"><img src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040211_c8fd4865-285e-4c1f-8a37-4bfe0771357b.png&amp;w=2560&amp;q=85" alt="" /></div>
-            <img className="lumen-cutout" src="https://images.higgs.ai/?default=1&amp;output=webp&amp;url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261102_040415_2ab95096-8c39-449f-b36c-17c2813815a4.png&amp;w=2560&amp;q=85" alt="The same farmhouse at dusk with warm amber windows" />
-          </div>
-        </div>
-        <div className="lumen-tilt" />
         <canvas className="lumen-fog" ref={canvasRef} aria-hidden="true" />
         <div className="lumen-ui">
           {/* <h1><span className="lumen-line-one">$0 Electricity Bills</span><span><i>for the next</i> <span className="lumen-years">7 Years</span></span></h1> */}

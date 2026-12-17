@@ -39,32 +39,10 @@
 .lumen-hero button { font: inherit; background: none; border: 0; cursor: pointer; }
 .lumen-sky,
 .lumen-sky img,
-.lumen-home,
-.lumen-set,
-.lumen-ground,
-.lumen-ground img,
-.lumen-cutout,
-.lumen-tilt,
 .lumen-fog { position: absolute; inset: 0; width: 100%; height: 100%; }
-.lumen-sky img,
-.lumen-ground img,
-.lumen-cutout { display: block; object-fit: cover; object-position: 50% 62%; }
-.lumen-sky img { filter: blur(calc(7 * var(--u))); transform: scale(1.05); }
+.lumen-sky img { display: block; object-fit: cover; object-position: center; }
+.lumen-sky-day { opacity: calc(1 - var(--k)); }
 .lumen-sky-night { opacity: var(--k); }
-.lumen-home { will-change: transform; transform: translate3d(0, var(--sink, 0px), 0); }
-.lumen-set { visibility: hidden; }
-.lumen-set.is-on { visibility: visible; }
-.lumen-ground {
-  -webkit-mask-image: linear-gradient(transparent 54%, #000 64%);
-  mask-image: linear-gradient(transparent 54%, #000 64%);
-}
-.lumen-tilt {
-  pointer-events: none;
-  -webkit-backdrop-filter: blur(calc(9 * var(--u)));
-  backdrop-filter: blur(calc(9 * var(--u)));
-  -webkit-mask-image: linear-gradient(transparent 70%, #000 92%);
-  mask-image: linear-gradient(transparent 70%, #000 92%);
-}
 .lumen-fog { pointer-events: none; }
 .lumen-ui {
   position: absolute;
@@ -213,9 +191,7 @@
   .lumen-side > a:first-child { display: none; }
   .lumen-cta { height: 40px; padding: 0 16px; font-size: 14px; }
   .lumen-ui h1 { margin-top: 34px; padding: 0 16px; font-size: clamp(34px,10.4vw,56px); }
-  .lumen-sky img,
-  .lumen-ground img,
-  .lumen-cutout { object-position: 72% 62% !important; }
+  .lumen-sky img { object-position: center; }
   .lumen-dock { width: 100%; padding: 0 16px 24px; }
   .lumen-toggle { width: 220px; max-width: 220px; height: 68px; }
   .lumen-toggle b { font-size: 14px; }
