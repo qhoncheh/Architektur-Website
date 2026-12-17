@@ -34,7 +34,7 @@ const resources = {
         heroLabel: "Featured architecture project", studio: "INDEPENDENT ARCHITECTURE STUDIO",
         description: "We shape considered spaces for living, gathering and belonging.", exploreLabel: "Explore selected work", explore: "EXPLORE THE WORK",
         scroll: "SCROLL TO DISCOVER", category: "RESIDENTIAL · INTERIORS · OBJECTS",
-        approach: "01 / OUR APPROACH", approachTitle: "DESIGNING A SENSE OF PLACE", introTitle: "Less, but|more meaningful.",
+        approach: "01 / OUR APPROACH", approachTitle: "DESIGNING A SENSE OF PLACE", introTitle: "Less is more",
         introText: "We are an independent architecture and interior design studio creating places with a strong sense of identity. Our work begins with listening—to the land, to the light, and to the lives that will unfold within each space.",
         noteOne: "THOUGHTFUL BY DESIGN.", noteTwo: "TIMELESS BY NATURE.", selected: "02 / SELECTED WORK", selectedTitle: "Built around|how we live.",
         // selectedText: "A collection of places shaped by light, material and the everyday rituals of life.",
