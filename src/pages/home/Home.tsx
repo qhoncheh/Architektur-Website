@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { slides } from "../../components/projects/projectsData";
 import HomeAssistant from "../../components/layout/HomeAssistant";
+import { publicAsset } from "../../utils/publicAsset";
 import "./Home.css";
 
 const Arrow = () => <span aria-hidden="true" className="arrow-icon">↗</span>;
@@ -224,8 +225,8 @@ const Home = () => {
     <div className="home-page">
       <section className="lumen-hero" ref={heroRef} aria-label={t("home.heroLabel")}>
         <div className="lumen-sky" aria-hidden="true">
-          <img className="lumen-sky-day" src="/روز.png" alt="" />
-          <img className="lumen-sky-night" src="/شب.png" alt="" />
+          <img className="lumen-sky-day" src={publicAsset("روز.png")} alt="" />
+          <img className="lumen-sky-night" src={publicAsset("شب.png")} alt="" />
         </div>
         <canvas className="lumen-fog" ref={canvasRef} aria-hidden="true" />
         <div className="lumen-ui">
