@@ -1,3 +1,5 @@
+import { publicAsset } from "../../utils/publicAsset";
+
 export type ProjectCategory = "architecture" | "interior";
 
 export type Project = {
@@ -28,11 +30,11 @@ export const slides: Project[] = [
     year: { design: "2025", completion: "2026" },
     textKey: "project.villaKhezershahr.text",
     images: [
-      "/projects/third/3-asli.jpg",
-      "/projects/third/3.jpg",
-      "/projects/third/33.jpg",
-      "/projects/third/333.jpg",
-      "/projects/third/3333.jpg",
+      publicAsset("projects/third/3-asli.jpg"),
+      publicAsset("projects/third/3.jpg"),
+      publicAsset("projects/third/33.jpg"),
+      publicAsset("projects/third/333.jpg"),
+      publicAsset("projects/third/3333.jpg"),
     ],
   },
   {
@@ -47,10 +49,10 @@ export const slides: Project[] = [
     year: { design: "2024", completion: "2025" },
     textKey: "project.apartmentInterior.text",
     images: [
-      "/projects/second/2.jpg",
-      "/projects/second/22.jpg",
-      "/projects/second/222.jpg",
-      "/projects/second/2222.jpg",
+      publicAsset("projects/second/2.jpg"),
+      publicAsset("projects/second/22.jpg"),
+      publicAsset("projects/second/222.jpg"),
+      publicAsset("projects/second/2222.jpg"),
     ],
   },
   {
@@ -65,10 +67,10 @@ export const slides: Project[] = [
     year: { design: "2025", completion: "2025" },
     textKey: "project.duplexElahieh.text",
     images: [
-      "/projects/first/0-double living room.jpg",
-      "/projects/first/0-living room 01.jpg",
-      "/projects/first/0-living room 2.jpg",
-      "/projects/first/0-Tv wall.jpg",
+      publicAsset("projects/first/0-double living room.jpg"),
+      publicAsset("projects/first/0-living room 01.jpg"),
+      publicAsset("projects/first/0-living room 2.jpg"),
+      publicAsset("projects/first/0-Tv wall.jpg"),
     ],
   },
   {
@@ -83,15 +85,15 @@ export const slides: Project[] = [
     year: { design: "2025", completion: "2025" },
     textKey: "project.duplexKela.text",
     images: [
-      "/projects/four/01.png",
-      "/projects/four/02.png",
-      "/projects/four/010.png",
-      "/projects/four/11.png",
-      "/projects/four/12.png",
-      "/projects/four/020.png",
-      "/projects/four/سردرکلارا (1).jpg",
-      "/projects/four/سردرکلارا (3).jpg",
-      "/projects/four/سردرکلارا (4).jpg",
+      publicAsset("projects/four/01.png"),
+      publicAsset("projects/four/02.png"),
+      publicAsset("projects/four/010.png"),
+      publicAsset("projects/four/11.png"),
+      publicAsset("projects/four/12.png"),
+      publicAsset("projects/four/020.png"),
+      publicAsset("projects/four/سردرکلارا (1).jpg"),
+      publicAsset("projects/four/سردرکلارا (3).jpg"),
+      publicAsset("projects/four/سردرکلارا (4).jpg"),
     ],
   },
   {
@@ -106,13 +108,13 @@ export const slides: Project[] = [
     year: { design: "2026", completion: "2027" },
     textKey: "project.fifthProject.text",
     images: [
-      "/projects/five/1.png",
-      "/projects/five/2.png",
-      "/projects/five/02.jpeg",
-      "/projects/five/3.png",
-      "/projects/five/03.jpeg",
-      "/projects/five/4.png",
-      "/projects/five/04.jpeg",
+      publicAsset("projects/five/1.png"),
+      publicAsset("projects/five/2.png"),
+      publicAsset("projects/five/02.jpeg"),
+      publicAsset("projects/five/3.png"),
+      publicAsset("projects/five/03.jpeg"),
+      publicAsset("projects/five/4.png"),
+      publicAsset("projects/five/04.jpeg"),
     ],
   },
   // {

@@ -7,7 +7,7 @@ import 'aos/dist/aos.css';
 import "./i18n";
 
 createRoot(document.getElementById('root')!).render(
-  <BrowserRouter>
+  <BrowserRouter  basename="/Architektur-Website">
     <App />
   </BrowserRouter> 
 )

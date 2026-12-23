@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import { slides } from "../../components/projects/projectsData";
 import HomeAssistant from "../../components/layout/HomeAssistant";
+import { publicAsset } from "../../utils/publicAsset";
 import "./Home.css";
 
 const Arrow = () => <span aria-hidden="true" className="arrow-icon">↗</span>;
@@ -224,8 +225,8 @@ const Home = () => {
     <div className="home-page">
       <section className="lumen-hero" ref={heroRef} aria-label={t("home.heroLabel")}>
         <div className="lumen-sky" aria-hidden="true">
-          <img className="lumen-sky-day" src="/روز.png" alt="" />
-          <img className="lumen-sky-night" src="/شب.png" alt="" />
+          <img className="lumen-sky-day" src={publicAsset("روز.png")} alt="" />
+          <img className="lumen-sky-night" src={publicAsset("شب.png")} alt="" />
         </div>
         <canvas className="lumen-fog" ref={canvasRef} aria-hidden="true" />
         <div className="lumen-ui">
@@ -241,6 +242,11 @@ const Home = () => {
       </section>
 
       <section className="intro-section section-shell" id="intro">
+        <div
+          className="intro-background"
+          aria-hidden="true"
+          style={{ backgroundImage: `url("${publicAsset("projects/third/3-asli.jpg")}")` }}
+        />
         <div className="section-kicker reveal-up"><span>{t("home.approach")}</span><span>{t("home.approachTitle")}</span></div>
         <div className="intro-grid">
           <h2 className="reveal-up">{t("home.introTitle").split("|")[0]}<br /><em>{t("home.introTitle").split("|")[1]}</em></h2>
@@ -279,7 +285,10 @@ const Home = () => {
       </section>
 
       <section className="services-section">
-        <div className="services-image reveal-image" />
+        <div
+          className="services-image reveal-image"
+          style={{ backgroundImage: `url("${publicAsset("projects/third/3-asli.jpg")}")` }}
+        />
         <div className="services-content reveal-up"><span className="section-label">{t("home.services")}</span><h2>{t("home.servicesTitle").split("|")[0]}<br /><em>{t("home.servicesTitle").split("|")[1]}</em></h2><p>{t("home.servicesText")}</p>
           <div className="service-list"><div className="reveal-up" style={{ transitionDelay: "100ms" }}><span>01</span><span>{t("home.serviceArchitecture")}</span><span>↗</span></div><div className="reveal-up" style={{ transitionDelay: "200ms" }}><span>02</span><span>{t("home.serviceInterior")}</span><span>↗</span></div><div className="reveal-up" style={{ transitionDelay: "300ms" }}><span>03</span><span>{t("home.serviceSpatial")}</span><span>↗</span></div></div>
         </div>

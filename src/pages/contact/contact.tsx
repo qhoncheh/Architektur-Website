@@ -7,6 +7,7 @@ import { useTranslation } from "react-i18next";
 import { contactData } from "../../components/contact/data";
 import ContactItem from "../../components/contact/Contact";
 import { slides } from "../../components/projects/projectsData";
+import { publicAsset } from "../../utils/publicAsset";
 import "./Contact.css";
 
 const Contact = () => {
@@ -27,7 +28,7 @@ const Contact = () => {
   if (projectEmail) gmailComposeUrl.searchParams.set("to", projectEmail.value);
   gmailComposeUrl.searchParams.set("su", emailSubject);
   gmailComposeUrl.searchParams.set("body", emailBody);
-  const photoUrl = "/113.png";
+  const photoUrl = publicAsset("113.png");
 
   useEffect(() => {
     AOS.init({

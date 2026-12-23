@@ -157,12 +157,12 @@ html[lang="fa"] .home-page .services-content h2{
   background:#efede7;
   color:#25251f;
 }
-.home-page .intro-section::before{
+.home-page .intro-background{
   position:absolute;
   inset:-18px;
   z-index:-2;
-  background:url('/projects/third/3-asli.jpg') center 52% / cover no-repeat;
-  content:"";
+  background-position:center 52%;
+  background-size:cover;
   filter:blur(7px) saturate(.72);
   transform:scale(1.03);
 }
