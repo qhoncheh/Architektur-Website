@@ -3,7 +3,7 @@ import {
   MailOutlined,
   LinkedinOutlined,
 } from "@ant-design/icons";
-import { FaTelegramPlane } from "react-icons/fa";
+// import { FaTelegramPlane } from "react-icons/fa";
 import { IoPhonePortrait } from "react-icons/io5";
 
 export const contactData = [
