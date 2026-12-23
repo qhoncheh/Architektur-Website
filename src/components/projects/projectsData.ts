@@ -142,9 +142,9 @@ export const slides: Project[] = [
     year: { design: "1405", completion: "1405" },
     textKey: "",
     images: [
-      "/projects/six/فاینال سردر 01.jpg",
-      "/projects/six/رندر نهایی- تیره.png",
-      "/projects/six/رندر شب.png",
+      publicAsset("projects/six/03.jpg"),
+      publicAsset("projects/six/02.png"),
+      publicAsset("projects/six/01.png"),
     ],
   },
 ];
